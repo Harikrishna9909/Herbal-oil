@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Welcome | PureEssence Herbal Oil</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --primary: #2e7d32;
+            --dark: #1b5e20;
+            --accent: #81c784;
+            --bg: #f1f8e9;
+            --card: #ffffff;
+            --text: #333;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", sans-serif;
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text);
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background: linear-gradient(135deg, var(--primary), var(--dark));
+            padding: 16px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: #fff;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: 600;
+        }
+
+        .logo span {
+            color: var(--accent);
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .nav-links a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        /* ACCOUNT DROPDOWN */
+        .account {
+            position: relative;
+            cursor: pointer;
+            user-select: none;
+        }
+
+        .account span {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .account-menu {
+            display: none;
+            position: absolute;
+            right: 0;
+            top: 45px;
+            background: #fff;
+            color: #333;
+            border-radius: 6px;
+            width: 180px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+            z-index: 1000;
+        }
+
+        .account-menu a {
+            display: block;
+            padding: 12px 15px;
+            text-decoration: none;
+            color: #333;
+            font-size: 14px;
+        }
+
+        .account-menu a:hover {
+            background: var(--bg);
+        }
+
+        .account-menu.show {
+            display: block;
+        }
+
+        /* WELCOME */
+        .welcome {
+            text-align: center;
+            margin: 40px auto 20px;
+        }
+
+        .welcome h1 {
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+
+        .welcome p {
+            color: #555;
+            font-size: 16px;
+        }
+
+        /* PRODUCT */
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .product-card {
+            background: var(--card);
+            border-radius: 14px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 30px;
+            padding: 30px;
+            align-items: center;
+        }
+
+        .product-image img {
+            width: 100%;
+            border-radius: 12px;
+            object-fit: cover;
+        }
+
+        .product-info h2 {
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+
+        .product-info ul {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+
+        .product-info ul li {
+            margin-bottom: 8px;
+            padding-left: 22px;
+            position: relative;
+            font-size: 15px;
+        }
+
+        .product-info ul li::before {
+            content: "✔";
+            color: var(--primary);
+            position: absolute;
+            left: 0;
+        }
+
+        .order-section {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .order-section input {
+            width: 70px;
+            padding: 8px;
+            font-size: 15px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            text-align: center;
+        }
+
+        .order-btn {
+            background: var(--primary);
+            color: #fff;
+            border: none;
+            padding: 12px 24px;
+            font-size: 15px;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .order-btn:hover {
+            background: var(--dark);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+            color: #777;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 900px) {
+            .product-card {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div class="logo">
+        Pure<span>Essence</span>
+    </div>
+
+    <div class="nav-links">
+        <a href="#">Home</a>
+        <a href="{% url 'my_bookings' %}">My Orders</a>
+        <a href="#">Help</a>
+
+        <div class="account" id="accountToggle">
+            <span>
+                <i class="fas fa-user-circle"></i> Arjun
+                <i class="fas fa-caret-down"></i>
+            </span>
+
+            <div class="account-menu" id="accountMenu">
+                <a href="#">My Profile</a>
+                <a href="#">Settings</a>
+                <a href="#">Change Password</a>
+                <a href="{% url 'logout_view' %}">Logout</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- WELCOME -->
+<div class="welcome">
+    <h1>Welcome back, {{ user.first_name }}!</h1>
+    <p>Discover our premium herbal oils for your wellness journey</p>
+</div>
+
+<!-- PRODUCT -->
+<div class="container">
+    <div class="product-card">
+        <div class="product-image">
+            <img src="{{ products.image.url }}" alt="Herbal Oil">
+        </div>
+
+        <div class="product-info">
+            <h2>{{ products.product_name}}</h2>
+            <p>{{ products.description}}</p>
+
+            <ul>
+                <li>Promotes Hair Growth</li>
+                <li>Reduces Hair Fall</li>
+                <li>Adds Natural Shine</li>
+                <li>Prevents Dryness & Frizz</li>
+                <li>Fights Dandruff</li>
+                <li>Delays Premature Greying</li>
+            </ul>
+            <h3>{{ products.price }}</h3>
+
+            <div class="order-section">
+
+                <button class="order-btn" onclick="window.location.href='{% url 'book_product' products.id %}'">
+                    <i class="fas fa-shopping-cart"></i> Order Online
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer>
+    © 2025 PureEssence Herbal Oil. All Rights Reserved.
+</footer>
+
+<script>
+    const toggle = document.getElementById("accountToggle");
+    const menu = document.getElementById("accountMenu");
+
+    toggle.addEventListener("click", function (e) {
+        e.stopPropagation();
+        menu.classList.toggle("show");
+    });
+
+    document.addEventListener("click", function () {
+        menu.classList.remove("show");
+    });
+</script>
+
+</body>
+</html>

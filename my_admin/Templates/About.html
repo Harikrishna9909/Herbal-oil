@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Our Herbal Hair Oil</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f5f9f0;
+            color: #2d5016;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #3a7d34, #2d5016);
+            color: white;
+            padding: 30px 0;
+            text-align: center;
+            border-radius: 0 0 20px 20px;
+            box-shadow: 0 4px 12px rgba(45, 80, 22, 0.2);
+        }
+
+        .logo {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .logo i {
+            margin-right: 10px;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            margin-bottom: 15px;
+        }
+
+        .tagline {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .about-section {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            margin: 50px 0;
+            gap: 40px;
+        }
+
+        .about-text {
+            flex: 1;
+            min-width: 300px;
+            padding: 20px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(45, 80, 22, 0.1);
+            border-left: 5px solid #4caf50;
+        }
+
+        .about-image {
+            flex: 1;
+            min-width: 300px;
+            text-align: center;
+        }
+
+        .about-image img {
+            max-width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(45, 80, 22, 0.2);
+            height: 300px;
+            object-fit: cover;
+        }
+
+        h2 {
+            color: #2d5016;
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        h2:after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            width: 50px;
+            height: 3px;
+            background-color: #4caf50;
+        }
+
+        p {
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+
+        .features {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin: 40px 0;
+        }
+
+        .feature-card {
+            flex: 1;
+            min-width: 250px;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(45, 80, 22, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            color: #4caf50;
+            margin-bottom: 15px;
+        }
+
+        .feature-card h3 {
+            color: #2d5016;
+            margin-bottom: 10px;
+        }
+
+        .ingredients {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            margin: 40px 0;
+            box-shadow: 0 5px 15px rgba(45, 80, 22, 0.1);
+        }
+
+        .ingredient-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .ingredient {
+            background: #e8f5e9;
+            padding: 10px 15px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+        }
+
+        footer {
+            background: linear-gradient(135deg, #2d5016, #3a7d34);
+            color: white;
+            text-align: center;
+            padding: 30px 0;
+            margin-top: 50px;
+            border-radius: 20px 20px 0 0;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #4caf50;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 10px rgba(76, 175, 80, 0.3);
+        }
+
+        .cta-button:hover {
+            background: #3a7d34;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 15px rgba(76, 175, 80, 0.4);
+        }
+
+        @media (max-width: 768px) {
+            .about-section {
+                flex-direction: column;
+            }
+
+            .about-text, .about-image {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <i>🌿</i> Herbal Essence
+            </div>
+            <h1>About Our Herbal Hair Oil</h1>
+            <p class="tagline">Nature's Secret for Healthy, Lustrous Hair</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <section class="about-section">
+            <div class="about-text">
+                <h2>Our Story</h2>
+                <p>Our herbal hair oil is crafted with a unique blend of nature's finest ingredients, carefully selected to nourish your hair from root to tip. Drawing from ancient Ayurvedic traditions, we've created a formula that promotes hair growth, reduces hair fall, and adds natural shine.</p>
+                <p>Each ingredient is ethically sourced and processed to preserve its natural potency, ensuring you receive the full benefits of nature's healing power.</p>
+                <a href="#" class="cta-button">Discover Our Products</a>
+            </div>
+            <div class="about-image">
+                <img src="https://www.shutterstock.com/image-photo/natural-hair-care-products-herbal-260nw-2504789003.jpg" alt="Herbal Hair Oil">
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="feature-card">
+                <div class="feature-icon">🌱</div>
+                <h3>100% Natural</h3>
+                <p>Pure herbal ingredients with no chemicals or artificial additives</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">💧</div>
+                <h3>Deep Nourishment</h3>
+                <p>Penetrates deep into hair follicles for complete care</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">✨</div>
+                <h3>Visible Results</h3>
+                <p>Noticeable improvement in hair texture and growth</p>
+            </div>
+        </section>
+
+        <section class="ingredients">
+            <h2>Key Ingredients</h2>
+            <p>Our herbal hair oil contains a powerful blend of natural ingredients:</p>
+            <div class="ingredient-list">
+                <div class="ingredient">Amla</div>
+                <div class="ingredient">Bhringraj</div>
+                <div class="ingredient">Coconut Oil</div>
+                <div class="ingredient">Aloe Vera</div>
+                <div class="ingredient">Rosemary</div>
+                <div class="ingredient">Fenugreek</div>
+                <div class="ingredient">Hibiscus</div>
+                <div class="ingredient">Neem</div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>Experience the power of nature with our herbal hair oil</p>
+            <p>Contact us: info@herbalessence.com | (123) 456-7890</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Benefits of Our Herbal Hair Oil</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f5f9f0;
+            color: #2d5016;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #3a7d34, #2d5016);
+            color: white;
+            padding: 30px 0;
+            text-align: center;
+            border-radius: 0 0 20px 20px;
+            box-shadow: 0 4px 12px rgba(45, 80, 22, 0.2);
+        }
+
+        .logo {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .logo i {
+            margin-right: 10px;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            margin-bottom: 15px;
+        }
+
+        .tagline {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .intro-section {
+            text-align: center;
+            margin: 50px 0 30px;
+            padding: 0 20px;
+        }
+
+        .intro-section h2 {
+            color: #2d5016;
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .intro-section h2:after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: #4caf50;
+        }
+
+        .intro-section p {
+            max-width: 800px;
+            margin: 0 auto 30px;
+            font-size: 1.1rem;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 25px;
+            margin: 40px 0;
+        }
+
+        .benefit-card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 5px 15px rgba(45, 80, 22, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-left: 5px solid #4caf50;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(45, 80, 22, 0.15);
+        }
+
+        .benefit-number {
+            display: inline-block;
+            width: 35px;
+            height: 35px;
+            background: #4caf50;
+            color: white;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 35px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .benefit-icon {
+            font-size: 2.5rem;
+            color: #4caf50;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .benefit-card h3 {
+            color: #2d5016;
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+        }
+
+        .benefit-card p {
+            margin-bottom: 15px;
+            flex-grow: 1;
+        }
+
+        .benefit-highlight {
+            background: #e8f5e9;
+            padding: 10px 15px;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            border-left: 3px solid #4caf50;
+        }
+
+        .testimonial-section {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            margin: 50px 0;
+            box-shadow: 0 5px 15px rgba(45, 80, 22, 0.1);
+            text-align: center;
+        }
+
+        .testimonial-section h2 {
+            color: #2d5016;
+            margin-bottom: 30px;
+            font-size: 1.8rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .testimonial-section h2:after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: #4caf50;
+        }
+
+        .testimonial {
+            max-width: 800px;
+            margin: 0 auto;
+            font-style: italic;
+            font-size: 1.1rem;
+            line-height: 1.8;
+            position: relative;
+        }
+
+        .testimonial:before, .testimonial:after {
+            content: '"';
+            font-size: 3rem;
+            color: #4caf50;
+            position: absolute;
+            opacity: 0.3;
+        }
+
+        .testimonial:before {
+            top: -20px;
+            left: -30px;
+        }
+
+        .testimonial:after {
+            bottom: -40px;
+            right: -30px;
+        }
+
+        .customer {
+            margin-top: 30px;
+            font-weight: bold;
+            color: #3a7d34;
+        }
+
+        .cta-section {
+            text-align: center;
+            margin: 50px 0;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #4caf50;
+            color: white;
+            padding: 15px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 10px rgba(76, 175, 80, 0.3);
+        }
+
+        .cta-button:hover {
+            background: #3a7d34;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 15px rgba(76, 175, 80, 0.4);
+        }
+
+        footer {
+            background: linear-gradient(135deg, #2d5016, #3a7d34);
+            color: white;
+            text-align: center;
+            padding: 30px 0;
+            margin-top: 50px;
+            border-radius: 20px 20px 0 0;
+        }
+
+        @media (max-width: 768px) {
+            .benefits-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .testimonial-section {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <i>🌿</i> Herbal Essence
+            </div>
+            <h1>Benefits of Our Herbal Hair Oil</h1>
+            <p class="tagline">Discover 10 Powerful Ways Our Natural Formula Transforms Your Hair</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <section class="intro-section">
+            <h2>Why Choose Our Herbal Hair Oil?</h2>
+            <p>Our carefully crafted herbal hair oil is more than just a hair product - it's a natural solution for all your hair concerns. Formulated with ancient wisdom and modern science, it delivers visible results without harmful chemicals.</p>
+        </section>
+
+        <section class="benefits-grid">
+            <div class="benefit-card">
+                <div class="benefit-number">1</div>
+                <div class="benefit-icon">💆‍♀️</div>
+                <h3>Promotes Hair Growth</h3>
+                <p>Stimulates hair follicles and improves blood circulation to the scalp, encouraging faster and thicker hair growth.</p>
+                <div class="benefit-highlight">Visible results in just 4-6 weeks</div>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-number">2</div>
+                <div class="benefit-icon">🛡️</div>
+                <h3>Reduces Hair Fall</h3>
+                <p>Strengthens hair roots and minimizes breakage, reducing hair fall by up to 70% with regular use.</p>
+                <div class="benefit-highlight">Contains Bhringraj, known as the "king of herbs" for hair</div>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-number">3</div>
+                <div class="benefit-icon">✨</div>
+                <h3>Adds Natural Shine</h3>
+                <p>Nourishes hair shafts and seals cuticles, giving your hair a healthy, radiant shine without artificial products.</p>
+                <div class="benefit-highlight">No silicone or synthetic shine enhancers</div>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-number">4</div>
+                <div class="benefit-icon">💧</div>
+                <h3>Prevents Dryness & Frizz</h3>
+                <p>Deeply moisturizes hair and scalp, controlling frizz and keeping hair manageable in all weather conditions.</p>
+                <div class="benefit-highlight">Perfect for all hair types, especially dry and frizzy hair</div>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-number">5</div>
+                <div class="benefit-icon">🌱</div>
+                <h3>Fights Dandruff</h3>
+                <p>Antifungal and antibacterial properties help eliminate dandruff and prevent its recurrence.</p>
+                <div class="benefit-highlight">Contains Neem and Tea Tree oil for scalp health</div>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-number">6</div>
+                <div class="benefit-icon">⏳</div>
+                <h3>Delays Premature Greying</h3>
+                <p>Rich in antioxidants that protect hair pigments and slow down the greying process.</p>
+                <div class="benefit-highlight">Amla in our formula is known for preventing premature greying</div>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-number">7</div>
+                <div class="benefit-icon">🌿</div>
+                <h3>Improves Scalp Health</h3>
+                <p>Nourishes the scalp, reduces inflammation, and balances oil production for a healthier environment for hair growth.</p>
+                <div class="benefit-highlight">Soothes itchy and irritated scalp</div>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-number">8</div>
+                <div class="benefit-icon">🔒</div>
+                <h3>Prevents Split Ends</h3>
+                <p>Strengthens hair from within, reducing brittleness and preventing split ends and breakage.</p>
+                <div class="benefit-highlight">Reduces the need for frequent trims</div>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-number">9</div>
+                <div class="benefit-icon">🌀</div>
+                <h3>Enhances Hair Texture</h3>
+                <p>Makes hair softer, smoother, and more manageable, improving overall texture with regular application.</p>
+                <div class="benefit-highlight">Noticeable improvement in just 2-3 uses</div>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-number">10</div>
+                <div class="benefit-icon">💤</div>
+                <h3>Promotes Relaxation</h3>
+                <p>The gentle massage with our aromatic oil relieves stress and promotes better sleep.</p>
+                <div class="benefit-highlight">Infused with calming essential oils</div>
+            </div>
+        </section>
+
+        <section class="testimonial-section">
+            <h2>What Our Customers Say</h2>
+            <div class="testimonial">
+                "I've struggled with hair fall for years and tried countless products. After using Herbal Essence oil for just two months, my hair fall reduced dramatically and my hair looks thicker and healthier than ever before. This is truly a miracle in a bottle!"
+            </div>
+            <div class="customer">- Priya Sharma, Regular User for 6 Months</div>
+        </section>
+
+        <section class="cta-section">
+            <a href="#" class="cta-button">Experience These Benefits Today</a>
+        </section>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>Transform Your Hair Naturally with Herbal Essence</p>
+            <p>Contact us: info@herbalessence.com | (123) 456-7890</p>
+        </div>
+    </footer>
+</body>
+</html>
